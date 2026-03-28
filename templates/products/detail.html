@@ -482,11 +482,11 @@
       </div>
 
       <div class="price-row">
-        <div class="price">${{ product.price }}</div>
-        <div class="old-price">${{ product.price|add:20 }}</div>
+        <div class="price">₹{{ product.price }}</div>
+        <div class="old-price">₹{{ product.price|add:20 }}</div>
       </div>
 
-      <span class="offer-pill">Special Offer • Save 20% today</span>
+      <!--<span class="offer-pill">Special Offer • Save 20% today</span>-->
 
       <div class="seller-line">
         Sold by: <strong>{{ product.seller.username }}</strong><br>
@@ -576,7 +576,7 @@
 
           <div class="related-body">
             <h4>{{ product.name }}</h4>
-            <div class="rel-price">${{ product.price }}</div>
+            <div class="rel-price">₹{{ product.price }}</div>
             <a href="/products/detail/{{ product.id }}/">View Product</a>
           </div>
         </div>

@@ -374,10 +374,13 @@
             </div>
 
             <div class="field">
-              <label for="pincode">Pincode</label>
-              <input id="pincode" type="text" name="pincode" placeholder="Enter pincode" required>
-            </div>
-          </div>
+  <label for="pincode">Pincode</label>
+  <input id="pincode" type="text" name="pincode"
+         placeholder="Enter pincode"
+         pattern="[0-9]{6}"
+         maxlength="6"
+         required>
+</div>
         </div>
 
         <div class="section-box">
@@ -425,13 +428,13 @@
           {% for item in cart_items %}
             <div class="summary-item">
               <div class="summary-name">{{ item.product.name }} × {{ item.quantity }}</div>
-              <div>${{ item.product.price }}</div>
+              <div>{{ item.product.price }}</div>
             </div>
           {% endfor %}
 
           <div class="summary-total">
             <small>Total Payable</small>
-            <strong>${{ total }}</strong>
+            <strong>₹{{ total }}</strong>
           </div>
         </div>
 

@@ -793,13 +793,13 @@
       {% for item in cart_items %}
         <div class="summary-item">
           <div class="summary-name">{{ item.product.name }} × {{ item.quantity }}</div>
-          <div>${{ item.product.price }}</div>
+          <div>{{ item.product.price }}</div>
         </div>
       {% endfor %}
 
       <div class="summary-total">
         <small>Total Amount</small>
-        <strong>${{ total }}</strong>
+        <strong>{{ total }}</strong>
       </div>
 
       <p class="summary-help">
